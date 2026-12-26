@@ -2,7 +2,7 @@
 
 58 blocks of 6 points, chosen from 41 points, such that every one of the 820 pairs of points lies inside at least one block.
 
-Permanent copy on Zenodo, for citing: [10.5281/zenodo.25629999](https://doi.org/10.5281/zenodo.25629999)
+Permanent copy on Zenodo, for citing: [10.5281/zenodo.25629998](https://doi.org/10.5281/zenodo.25629998) (always opens the newest version)
 
 | | Blocks |
 |---|---|
@@ -35,4 +35,10 @@ The listed value was looked up by hand on 25 December 2026. No earlier design wi
 
 - `C_41_6_2_58.txt`: the design, one block per line, points numbered from 1.
 - `verify.py`, `verify2.py`: the two checkers.
-- `LICENSE`: MIT.
+- `CITATION.cff`: how to cite this design.
+- `SHA256SUMS.txt`: checksums of the files. `sha256sum -c SHA256SUMS.txt` tests them all at once.
+- `LICENSE`, `LICENSE-DATA.txt`, `LICENSE-CODE.md`: the licences.
+
+## Licence
+
+Free for noncommercial use, with credit. The design and the texts are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The Python checkers are under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). For commercial use, please [open an issue](https://github.com/AytuncUnal/covering-designs/issues) first. Copies released before this version came with the MIT licence, which still applies to those copies.

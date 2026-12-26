@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite them as below."
+type: dataset
+title: "A covering design with 58 blocks: C(41,6,2) ≤ 58"
+abstract: "58 blocks of 6 points, chosen from 41 points, such that every pair of points lies inside at least one block."
+authors:
+  - family-names: "Ünal"
+    given-names: "Aytunç"
+doi: "10.5281/zenodo.25629998"
+url: "https://github.com/AytuncUnal/covering-design-41-6-2"
+repository-code: "https://github.com/AytuncUnal/covering-design-41-6-2"
+license: CC-BY-NC-4.0
+date-released: "2026-12-25"
+keywords:
+  - "covering design"
+  - "combinatorics"
